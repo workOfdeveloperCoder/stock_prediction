@@ -1,0 +1,10 @@
+# Laravel env
+/laravel_app/.env
+/laravel_app/vendor
+
+# Python env
+/backend_ai/.env
+/backend_ai/.venv/
+
+# ML models / checkpoints
+/backend_ai/models/checkpoints/*.pkl
